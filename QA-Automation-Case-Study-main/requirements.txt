@@ -1,5 +1,0 @@
-pytest
-playwright
-requests
-python-dotenv
-pytest-playwright
