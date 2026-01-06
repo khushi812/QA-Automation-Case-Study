@@ -1,1 +1,0 @@
-# QA-Automation-Case-Study
